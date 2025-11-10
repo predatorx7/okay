@@ -1,0 +1,23 @@
+[tool.poetry]
+name = "okay"
+version = "0.1.0"
+description = "FastAPI project with image serving and client tracking"
+authors = ["Mushaheed Syed <mushaheed.syed@proton.me>"]
+readme = "README.md"
+
+[tool.poetry.dependencies]
+python = "^3.10"
+fastapi = "^0.104.1"
+uvicorn = {extras = ["standard"], version = "^0.24.0"}
+firebase-admin = "^6.3.0"
+python-dotenv = "^1.0.0"
+user-agents = "^2.2.0"
+pillow = "^10.1.0"
+
+[tool.poetry.group.dev.dependencies]
+pytest = "^7.4.3"
+black = "^23.11.0"
+
+[build-system]
+requires = ["poetry-core>=2.0.0,<3.0.0"]
+build-backend = "poetry.core.masonry.api"
