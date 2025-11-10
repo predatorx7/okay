@@ -4,6 +4,7 @@ version = "0.1.0"
 description = "FastAPI project with image serving and client tracking"
 authors = ["Mushaheed Syed <mushaheed.syed@proton.me>"]
 readme = "README.md"
+package-mode = false
 
 [tool.poetry.dependencies]
 python = "^3.10"

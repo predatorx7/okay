@@ -49,8 +49,8 @@ firebase-service-account.json
 Thumbs.db
 
 # Images (except .gitkeep)
-static/images/*
-!static/images/.gitkeep
+# static/images/*
+# !static/images/.gitkeep
 
 # Logs
 *.log
